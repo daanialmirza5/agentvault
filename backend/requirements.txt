@@ -27,4 +27,4 @@ annotated-types==0.8.0
 annotated-doc==0.0.5
 typing-extensions==4.16.0
 typing-inspection==0.4.4
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
